@@ -161,3 +161,5 @@ Things to practice next.
 - Rewrite old callbacks as promises
 
 - Rewrite old callbacks as promises
+
+- Add JSDoc comments to practice functions
