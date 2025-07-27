@@ -189,3 +189,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:22:49] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:22:50] Optional chaining (?.) avoids crashes on undefined nested keys.
+
+[2026-05-16 09:22:51] Destructuring: const { name, age } = user works well for objects.
