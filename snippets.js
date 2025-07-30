@@ -236,3 +236,6 @@ const keys = Object.keys({ a: 1, b: 2 });
 
 // Object keys
 const keys = Object.keys({ a: 1, b: 2 });
+
+// Object keys
+const keys = Object.keys({ a: 1, b: 2 });
