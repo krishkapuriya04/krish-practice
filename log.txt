@@ -1,0 +1,4 @@
+# Practice log
+
+Session: promises basics — 30 min (2026-05-16 09:02:09)
+Session: string methods — 20 min (2026-05-16 09:02:09)

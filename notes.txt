@@ -1,0 +1,27 @@
+# Practice Notes
+
+Started tracking small JavaScript learnings here.
+
+[2026-05-16 09:02:09] Reviewed forEach vs map — map returns a new array.
+
+[2026-05-16 09:02:09] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:02:09] Reviewed forEach vs map — map returns a new array.
+
+[2026-05-16 09:02:09] Spread operator copies arrays without mutating the original.
+
+[2026-05-16 09:02:09] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:02:09] Truthy/falsy: empty string and 0 are falsy in conditions.
+
+[2026-05-16 09:02:09] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:02:09] Optional chaining (?.) avoids crashes on undefined nested keys.
+
+[2026-05-16 09:02:09] Template literals make string building much cleaner.
+
+[2026-05-16 09:02:09] Spread operator copies arrays without mutating the original.
+
+[2026-05-16 09:02:09] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:06:01] Truthy/falsy: empty string and 0 are falsy in conditions.
