@@ -27,3 +27,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:01] Truthy/falsy: empty string and 0 are falsy in conditions.
 
 [2026-05-16 09:06:03] JSON.parse always needs try/catch when reading unknown input.
+
+[2026-05-16 09:06:04] Destructuring: const { name, age } = user works well for objects.
