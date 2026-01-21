@@ -31,3 +31,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:04] Destructuring: const { name, age } = user works well for objects.
 
 [2026-05-16 09:06:04] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:06:05] Template literals make string building much cleaner.
