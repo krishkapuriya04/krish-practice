@@ -19,3 +19,5 @@ Things to practice next.
 - Add JSDoc comments to practice functions
 
 - Practice fetch + async/await with a public API
+
+- Add JSDoc comments to practice functions
