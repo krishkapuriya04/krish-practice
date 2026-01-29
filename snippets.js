@@ -38,3 +38,6 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Safe default
 const name = user?.profile?.name ?? 'guest';
+
+// Object keys
+const keys = Object.keys({ a: 1, b: 2 });
