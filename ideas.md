@@ -21,3 +21,5 @@ Things to practice next.
 - Practice fetch + async/await with a public API
 
 - Add JSDoc comments to practice functions
+
+- Compare reduce vs manual loops for sums
