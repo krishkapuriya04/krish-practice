@@ -23,3 +23,5 @@ Things to practice next.
 - Add JSDoc comments to practice functions
 
 - Compare reduce vs manual loops for sums
+
+- Add JSDoc comments to practice functions
