@@ -47,3 +47,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:14] Truthy/falsy: empty string and 0 are falsy in conditions.
 
 [2026-05-16 09:06:14] Template literals make string building much cleaner.
+
+[2026-05-16 09:06:15] Reviewed forEach vs map — map returns a new array.
