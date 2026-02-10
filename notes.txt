@@ -51,3 +51,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:15] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:06:16] Spread operator copies arrays without mutating the original.
+
+[2026-05-16 09:06:16] Destructuring: const { name, age } = user works well for objects.
