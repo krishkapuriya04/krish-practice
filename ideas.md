@@ -41,3 +41,5 @@ Things to practice next.
 - Compare reduce vs manual loops for sums
 
 - Rewrite old callbacks as promises
+
+- Add JSDoc comments to practice functions
