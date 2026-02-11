@@ -39,3 +39,5 @@ Things to practice next.
 - Build a tiny todo CLI with readline
 
 - Compare reduce vs manual loops for sums
+
+- Rewrite old callbacks as promises
