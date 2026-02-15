@@ -75,3 +75,6 @@ const evens = [1, 2, 3, 4].filter((n) => n % 2 === 0);
 
 // Sum numbers in an array
 const total = [1, 2, 3].reduce((a, n) => a + n, 0);
+
+// Sum numbers in an array
+const total = [1, 2, 3].reduce((a, n) => a + n, 0);
