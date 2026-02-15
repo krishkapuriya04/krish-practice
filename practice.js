@@ -69,3 +69,6 @@ const evens = [1, 2, 3, 4].filter((n) => n % 2 === 0);
 
 // Promise example
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Filter even values
+const evens = [1, 2, 3, 4].filter((n) => n % 2 === 0);
