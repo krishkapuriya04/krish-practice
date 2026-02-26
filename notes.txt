@@ -63,3 +63,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:21] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:06:21] Spread operator copies arrays without mutating the original.
+
+[2026-05-16 09:06:22] Set keeps unique values — handy for deduping lists.
