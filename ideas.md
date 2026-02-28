@@ -51,3 +51,5 @@ Things to practice next.
 - Build a tiny todo CLI with readline
 
 - Compare reduce vs manual loops for sums
+
+- Compare reduce vs manual loops for sums
