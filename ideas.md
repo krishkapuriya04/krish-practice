@@ -55,3 +55,5 @@ Things to practice next.
 - Compare reduce vs manual loops for sums
 
 - Compare reduce vs manual loops for sums
+
+- Compare reduce vs manual loops for sums
