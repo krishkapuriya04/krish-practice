@@ -71,3 +71,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:25] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:06:26] Template literals make string building much cleaner.
+
+[2026-05-16 09:06:27] Template literals make string building much cleaner.
