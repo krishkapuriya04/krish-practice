@@ -59,3 +59,5 @@ Things to practice next.
 - Compare reduce vs manual loops for sums
 
 - Add JSDoc comments to practice functions
+
+- Add JSDoc comments to practice functions
