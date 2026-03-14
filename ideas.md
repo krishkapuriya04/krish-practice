@@ -69,3 +69,5 @@ Things to practice next.
 - Rewrite old callbacks as promises
 
 - Practice fetch + async/await with a public API
+
+- Compare reduce vs manual loops for sums
