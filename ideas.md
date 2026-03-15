@@ -71,3 +71,5 @@ Things to practice next.
 - Practice fetch + async/await with a public API
 
 - Compare reduce vs manual loops for sums
+
+- Practice fetch + async/await with a public API
