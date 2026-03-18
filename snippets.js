@@ -104,3 +104,6 @@ const keys = Object.keys({ a: 1, b: 2 });
 
 // Sum numbers in an array
 const total = [1, 2, 3].reduce((a, n) => a + n, 0);
+
+// Promise example
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
