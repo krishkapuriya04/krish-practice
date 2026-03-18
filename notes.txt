@@ -91,3 +91,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:35] Spread operator copies arrays without mutating the original.
 
 [2026-05-16 09:06:35] Destructuring: const { name, age } = user works well for objects.
+
+[2026-05-16 09:06:36] Spread operator copies arrays without mutating the original.
