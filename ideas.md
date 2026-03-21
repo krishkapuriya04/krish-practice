@@ -79,3 +79,5 @@ Things to practice next.
 - Build a tiny todo CLI with readline
 
 - Practice fetch + async/await with a public API
+
+- Rewrite old callbacks as promises
