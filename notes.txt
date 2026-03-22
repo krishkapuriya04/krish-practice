@@ -101,3 +101,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:39] Template literals make string building much cleaner.
 
 [2026-05-16 09:06:40] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:06:40] Truthy/falsy: empty string and 0 are falsy in conditions.
