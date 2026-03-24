@@ -105,3 +105,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:40] Truthy/falsy: empty string and 0 are falsy in conditions.
 
 [2026-05-16 09:06:41] Truthy/falsy: empty string and 0 are falsy in conditions.
+
+[2026-05-16 09:06:42] Reviewed forEach vs map — map returns a new array.
