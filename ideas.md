@@ -97,3 +97,5 @@ Things to practice next.
 - Compare reduce vs manual loops for sums
 
 - Practice fetch + async/await with a public API
+
+- Add JSDoc comments to practice functions
