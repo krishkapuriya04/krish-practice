@@ -101,3 +101,5 @@ Things to practice next.
 - Add JSDoc comments to practice functions
 
 - Compare reduce vs manual loops for sums
+
+- Compare reduce vs manual loops for sums
