@@ -127,3 +127,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:06:51] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:06:53] JSON.parse always needs try/catch when reading unknown input.
+
+[2026-05-16 09:06:54] Destructuring: const { name, age } = user works well for objects.
