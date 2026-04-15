@@ -113,3 +113,5 @@ Things to practice next.
 - Practice fetch + async/await with a public API
 
 - Build a tiny todo CLI with readline
+
+- Rewrite old callbacks as promises
