@@ -128,3 +128,6 @@ const name = user?.profile?.name ?? 'guest';
 
 // Safe default
 const name = user?.profile?.name ?? 'guest';
+
+// Sum numbers in an array
+const total = [1, 2, 3].reduce((a, n) => a + n, 0);
