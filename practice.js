@@ -174,3 +174,6 @@ const name = user?.profile?.name ?? 'guest';
 
 // Promise example
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Promise example
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
