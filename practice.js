@@ -177,3 +177,6 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Promise example
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Object keys
+const keys = Object.keys({ a: 1, b: 2 });
