@@ -117,3 +117,5 @@ Things to practice next.
 - Rewrite old callbacks as promises
 
 - Practice fetch + async/await with a public API
+
+- Add JSDoc comments to practice functions
