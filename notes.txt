@@ -157,3 +157,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:07:11] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:07:12] Destructuring: const { name, age } = user works well for objects.
+
+[2026-05-16 09:07:14] Set keeps unique values — handy for deduping lists.
