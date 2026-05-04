@@ -131,3 +131,5 @@ Things to practice next.
 - Add JSDoc comments to practice functions
 
 - Practice fetch + async/await with a public API
+
+- Build a tiny todo CLI with readline
