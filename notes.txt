@@ -159,3 +159,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:07:12] Destructuring: const { name, age } = user works well for objects.
 
 [2026-05-16 09:07:14] Set keeps unique values — handy for deduping lists.
+
+[2026-05-16 09:07:16] JSON.parse always needs try/catch when reading unknown input.
