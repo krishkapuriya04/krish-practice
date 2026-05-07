@@ -143,3 +143,5 @@ Things to practice next.
 - Build a tiny todo CLI with readline
 
 - Build a tiny todo CLI with readline
+
+- Rewrite old callbacks as promises
