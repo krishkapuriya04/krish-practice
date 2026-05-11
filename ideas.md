@@ -149,3 +149,5 @@ Things to practice next.
 - Add JSDoc comments to practice functions
 
 - Build a tiny todo CLI with readline
+
+- Add JSDoc comments to practice functions
