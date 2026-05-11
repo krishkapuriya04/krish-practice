@@ -161,3 +161,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:07:14] Set keeps unique values — handy for deduping lists.
 
 [2026-05-16 09:07:16] JSON.parse always needs try/catch when reading unknown input.
+
+[2026-05-16 09:07:21] Reviewed forEach vs map — map returns a new array.
