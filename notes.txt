@@ -167,3 +167,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:07:24] Template literals make string building much cleaner.
 
 [2026-05-16 09:07:25] Optional chaining (?.) avoids crashes on undefined nested keys.
+
+[2026-05-16 09:07:26] Optional chaining (?.) avoids crashes on undefined nested keys.
