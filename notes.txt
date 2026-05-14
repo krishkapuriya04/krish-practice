@@ -165,3 +165,5 @@ Started tracking small JavaScript learnings here.
 [2026-05-16 09:07:21] Reviewed forEach vs map — map returns a new array.
 
 [2026-05-16 09:07:24] Template literals make string building much cleaner.
+
+[2026-05-16 09:07:25] Optional chaining (?.) avoids crashes on undefined nested keys.
