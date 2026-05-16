@@ -90,6 +90,20 @@ krish-practice/
 └── snippets.js
 ```
 
+## Historical backfill (2024 & 2025 only)
+
+Adds **new** backdated commits without touching existing 2026 history:
+
+```bash
+npm run generate:historical:dry   # preview
+npm run generate:historical       # create + push
+```
+
+| Year | Range | Count |
+|------|--------|-------|
+| 2025 | Full year | 60–70 commits |
+| 2024 | Jul–Dec only | 15–20 commits |
+
 ## Notes
 
 - First run on an empty repo creates the full history locally, then pushes once.

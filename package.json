@@ -5,7 +5,9 @@
   "main": "generate.js",
   "scripts": {
     "generate": "node generate.js",
-    "generate:dry": "node generate.js --dry-run"
+    "generate:dry": "node generate.js --dry-run",
+    "generate:historical": "node generate-historical.js",
+    "generate:historical:dry": "node generate-historical.js --dry-run"
   },
   "keywords": ["practice", "git", "nodejs"],
   "author": "krishkapuriya04",

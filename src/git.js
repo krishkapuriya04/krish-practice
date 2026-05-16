@@ -98,8 +98,9 @@ function formatGitDate(date) {
  * @param {string} message
  * @param {Date} when
  * @param {boolean} dryRun
+ * @param {string[]|null} files optional paths to stage (default: all)
  */
-function datedCommit(message, when, dryRun = false) {
+function datedCommit(message, when, dryRun = false, files = null) {
   const dateStr = formatGitDate(when);
 
   if (dryRun) {
@@ -107,7 +108,13 @@ function datedCommit(message, when, dryRun = false) {
     return;
   }
 
-  run("git add -A", { silent: true });
+  if (files && files.length > 0) {
+    for (const file of files) {
+      run(`git add -- "${file}"`, { silent: true });
+    }
+  } else {
+    run("git add -A", { silent: true });
+  }
 
   const env = {
     ...process.env,
