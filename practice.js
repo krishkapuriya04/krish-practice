@@ -246,3 +246,6 @@ const evens = [1, 2, 3, 4].filter((n) => n % 2 === 0);
 
 // Safe default
 const name = user?.profile?.name ?? 'guest';
+
+// Object keys
+const keys = Object.keys({ a: 1, b: 2 });
